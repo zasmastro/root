@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cortex@terminal</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="terminal">
+  <div class="titlebar">
+    <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+    <span class="titlebar-label">guest@cortex: ~</span>
+    <span class="status">● session active</span>
+  </div>
+
+  <div class="term-body" id="termBody">
+    <pre class="boot" id="bootText"></pre>
+    <div class="lines" id="lines"></div>
+    <div class="prompt-live" id="promptLive" hidden>
+      <span class="prompt-label">guest@cortex:~$</span>
+      <input id="cmdInput" class="cmd-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input" placeholder="type help" />
+    </div>
+    <div class="hint-line">Try: help, whoami, about, ls, cat skills.txt, cat social.txt, date, clear</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
